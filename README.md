@@ -1,4 +1,4 @@
-ESP32 Tomogatchi
+esPet Tomogatchi
 
 Custom Virtual Pet Firmware
 
@@ -8,7 +8,7 @@ A customizable virtual pet built on the ESP32 platform. Create, customize, and i
 
 🐾 About the Project
 
-ESP32 Tomogatchi is an open-ended virtual pet project focused on creating a customizable digital companion.
+esPet Tomogatchi is an open-ended virtual pet project focused on creating a customizable digital companion.
 
 Rather than being limited to a predefined pet or set of behaviors, the firmware is designed to provide a foundation that can be expanded, modified, and personalized.
 
@@ -51,7 +51,7 @@ Development and testing may use:
 
 The project is intended to use a modular structure:
 
-ESP32-Tomogatchi/
+esPet/
 ├── src/
 │   └── main.cpp
 ├── include/
