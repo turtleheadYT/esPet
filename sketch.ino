@@ -90,7 +90,7 @@ static void display_flush(lv_disp_drv_t *disp, const lv_area_t *area, lv_color_t
   uint32_t height = area->y2 - area->y1 + 1;
   tft.startWrite();
   tft.setAddrWindow(area->x1, area->y1, width, height);
-  tft.writePixels(reinterpret_cast<uint16_t *>(pixels), width * height, true, true);
+  tft.writePixels(reinterpret_cast<uint16_t *>(pixels), width * height);
   tft.endWrite();
   lv_disp_flush_ready(disp);
 }
@@ -117,7 +117,8 @@ static void build_ui() {
   lv_obj_t *wallpaper = lv_img_create(screen);
   lv_img_set_src(wallpaper, &wallpaper_descriptor);
   lv_obj_align(wallpaper, LV_ALIGN_CENTER, 0, 0);
-  lv_obj_clear_flag(wallpaper, LV_OBJ_FLAG_CLICKABLE);
+  lv_obj_add_flag(wallpaper, LV_OBJ_FLAG_CLICKABLE);
+  lv_obj_add_event_cb(wallpaper, on_screen_tap, LV_EVENT_CLICKED, nullptr);
 
   lv_obj_t *title = lv_label_create(screen);
   lv_label_set_text(title, "esPet");
