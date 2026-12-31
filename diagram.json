@@ -1,1 +1,35 @@
-test
+{
+  "version": 1,
+  "author": "turtleheadYT",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 140,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "board-ili9341-cap-touch",
+      "id": "lcd1",
+      "top": -130,
+      "left": 320,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "lcd1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "lcd1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "lcd1:SCK", "esp:12", "green", [ "v0" ] ],
+    [ "lcd1:MOSI", "esp:11", "green", [ "v0" ] ],
+    [ "lcd1:MISO", "esp:13", "green", [ "v0" ] ],
+    [ "lcd1:D/C", "esp:16", "blue", [ "v0" ] ],
+    [ "lcd1:CS", "esp:5", "blue", [ "v0" ] ],
+    [ "lcd1:SDA", "esp:7", "orange", [ "v0" ] ],
+    [ "lcd1:SCL", "esp:6", "orange", [ "v0" ] ],
+    [ "lcd1:LED", "esp:3V3", "red", [ "v0" ] ],
+    [ "lcd1:RST", "esp:3V3", "red", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
